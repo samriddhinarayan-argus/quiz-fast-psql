@@ -1,0 +1,5 @@
+__pycache__/
+.env
+env/
+alembic/__pycache__/
+alembic/versions/__pycache__/
